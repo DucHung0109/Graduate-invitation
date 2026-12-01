@@ -1,0 +1,165 @@
+/* Custom editorial styling complementing Tailwind CSS */
+
+:root {
+  --bg-cream: #faf9f6;
+  --text-navy: #1e293b;
+  --accent-gold: #d4af37;
+  --accent-pastel: #bfd7ea;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+/* Invitation Cover Splash */
+body.cover-locked {
+  overflow: hidden;
+}
+
+.cover-overlay {
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cover-perspective {
+  perspective: 1200px;
+}
+
+.cover-card {
+  transition:
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.4s ease;
+}
+
+.cover-flap {
+  transform-origin: top center;
+  backface-visibility: hidden;
+  transition:
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.5s ease;
+}
+
+.wax-seal {
+  background: radial-gradient(
+    circle at 32% 28%,
+    #f3e09d 0%,
+    #d4af37 48%,
+    #ab831b 100%
+  );
+  box-shadow:
+    0 10px 24px -8px rgba(181, 142, 36, 0.65),
+    inset 0 2px 4px rgba(255, 255, 255, 0.55),
+    inset 0 -3px 6px rgba(120, 86, 12, 0.35);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cover-card:hover .wax-seal {
+  transform: scale(1.06);
+}
+
+#invitation-cover.is-opening .cover-flap {
+  transform: rotateX(-165deg);
+  opacity: 0.15;
+}
+
+#invitation-cover.is-opening .cover-card {
+  transform: translateY(-10px) scale(1.02);
+}
+
+#invitation-cover.is-closing {
+  opacity: 0;
+  transform: scale(1.03);
+  pointer-events: none;
+}
+
+/* Arch Portrait Frame */
+.arch-frame,
+.arch-frame-outline {
+  border-radius: 999px 999px 24px 24px;
+}
+
+/* Countdown Cards */
+.countdown-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  border: 1px solid rgba(30, 41, 59, 0.08);
+  background: #faf9f6;
+  padding: 1rem 0.5rem;
+  box-shadow: 0 8px 24px -14px rgba(30, 41, 59, 0.14);
+}
+
+@media (min-width: 640px) {
+  .countdown-box {
+    border-radius: 1.25rem;
+    padding: 1.5rem 1rem;
+  }
+}
+
+.countdown-number {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--text-navy);
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-label {
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+@media (min-width: 640px) {
+  .countdown-label {
+    font-size: 0.75rem;
+  }
+}
+
+/* Subtle Scroll Reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Toast Active State */
+#toast.is-shown {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .cover-overlay,
+  .cover-card,
+  .cover-flap,
+  .wax-seal {
+    transition: none;
+  }
+
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
