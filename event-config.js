@@ -251,7 +251,7 @@ window.EVENT_CONFIG = {
       message: {
         greeting: "Gửi Thiên Phú,",
         paragraphs: [
-          "Cảm ơn Phú vì đã là bạn, vì những cuộc đi chơi trong thời gian vừa qua. Nay Hưng tốt nghiệp rồi, hy vọng Phú sẽ có mặt và có thêm những kỷ niệm cùng nhau. Ráng học tập chăm chỉ, anh mong được dữ lễ tốt nghiệp của em đấy!",
+          "Cảm ơn Phú vì đã là bạn, vì những cuộc đi chơi trong thời gian vừa qua. Nay Hưng tốt nghiệp rồi, hy vọng Phú sẽ có mặt và có thêm những kỷ niệm cùng nhau. Ráng học tập chăm chỉ, anh mong được dự lễ tốt nghiệp của em đấy!",
           "Ngày 06/12 này nhất định phải ghé trường chung vui và chụp thật nhiều ảnh kỷ niệm cùng Đức Hưng nhé!",
         ],
       },
