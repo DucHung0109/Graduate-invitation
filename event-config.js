@@ -279,6 +279,28 @@ window.EVENT_CONFIG = {
       },
     },
 
+    "dong-nghiep": {
+      name: "Các anh chị bạn đồng nghiệp",
+      message: {
+        greeting: "Gửi các anh chị bạn đồng nghiệp,",
+        paragraphs: [
+          "Cảm ơn tất cả mọi người vì những kỉ niệm ở công ty. Nay Hưng tốt nghiệp rồi, hy vọng mọi người sẽ có mặt và có thêm những kỷ niệm cùng nhau.",
+          "Ngày 06/12 này nhất định phải ghé trường chung vui và chụp thật nhiều ảnh kỷ niệm cùng Đức Hưng nhé!",
+        ],
+      },
+    },
+
+    "ban-hoc": {
+      name: "Bạn học",
+      message: {
+        greeting: "Gửi các bạn,",
+        paragraphs: [
+          "Cảm ơn mọi người vì đã là bạn, vì những kỉ niệm đã có cùng nhau. Nay Hưng tốt nghiệp rồi, hy vọng mọi người sẽ có mặt và có thêm những kỷ niệm cùng nhau. Hi vọng tương lai ra sau khi ra trường, mình vẫn có những cơ hội tụ tập cùng nhau!",
+          "Ngày 06/12 này nhất định phải ghé trường chung vui và chụp thật nhiều ảnh kỷ niệm cùng Đức Hưng nhé!",
+        ],
+      },
+    },
+
     "thu-ha": {
       name: "Thu Hà",
       // Không có mục message riêng -> tự động hiển thị lời ngỏ mặc định
